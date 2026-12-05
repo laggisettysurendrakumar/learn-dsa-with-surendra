@@ -1,131 +1,44 @@
-What is DSA (Data Structures and Algorithms)?
+# Learn DSA with Surendra (Beginner → Expert in C#)
 
-Data Structures and Algorithms (DSA) form the core of efficient programming. While data structures handle the organization, storage, and retrieval of data (like arrays, trees, stacks, etc.), algorithms are step-by-step procedures that manipulate this data to solve problems effectively. Together, they enable us to write optimized and scalable code.
+## What is DSA (Data Structures and Algorithms)?
+**Data Structures and Algorithms (DSA)** form the core of efficient programming. Data structures organize and store data (arrays, trees, stacks, graphs), while algorithms are step-by-step procedures that manipulate that data to solve problems cleanly and fast.
 
-Why Should You Learn DSA?
+## Why Learn DSA?
+- **Enhances Problem-Solving Skills:** Breaks complex problems into clear logical steps.
+- **Backbone of Modern Software:** Powers search engines, databases, maps, AI, and distributed systems.
+- **Cracks Top Tech Interviews:** Essential for Microsoft, Amazon, Google, Meta, and product-based roles.
 
-Mastering DSA is essential to becoming a skilled developer. 
+---
 
-Here’s why:
+## Step-by-Step DSA Learning Path (23 Topics · Beginner → Expert)
 
-Enhances Problem-Solving Skills: DSA helps you develop logical thinking and tackle complex coding challenges.
-Forms the Backbone of Modern Software: From navigation systems and search engines to AI, games, and databases — DSA is fundamental.
-Key to Cracking Top Tech Interviews: Companies like Google, Meta, Amazon, Microsoft, and Apple prioritize DSA skills during technical interviews.
+Each topic includes **plain-English intuition**, **well-commented C# examples**, and **graded practice problems (Easy / Medium / Hard)**:
 
+### Phase 1: Foundations & Core Arrays
+1. **[Logic Building](./1.%20Logic%20Building/1.%20Short%20info%20on%20Logic%20Building%20in%20Programming)** & **[Basic C# Problems](./1.%20Logic%20Building/2.%20basic%20problems)**
+2. **[Complexity Analysis (Big-O Time & Space)](./topics/02-complexity-analysis.md)**
+3. **[Arrays (Contiguous Memory & Kadane's Algorithm)](./topics/03-arrays.md)**
+4. **[Searching Techniques (Linear & Binary Search)](./topics/04-searching-techniques.md)**
+5. **[Sorting Methods (Bubble, Insertion, Merge, Quick Sort)](./topics/05-sorting-methods.md)**
+6. **[Hashing (`Dictionary` & `HashSet`)](./topics/06-hashing.md)**
+7. **[Two Pointer Method](./topics/07-two-pointer-method.md)**
+8. **[Sliding Window](./topics/08-sliding-window.md)**
+9. **[Prefix Sum](./topics/09-prefix-sum.md)**
+10. **[Strings (`StringBuilder` & Palindromes)](./topics/10-strings.md)**
 
+### Phase 2: Recursion, Linear & Non-Linear Structures
+11. **[Recursion](./topics/11-recursion.md)**
+12. **[Matrix / 2D Grid](./topics/12-matrix-grid.md)**
+13. **[Linked List (Reversal, Cycle Detection, LRU Cache)](./topics/13-linked-list.md)**
+14. **[Stack (LIFO & Monotonic Stack)](./topics/14-stack.md)**
+15. **[Queue (FIFO & BFS)](./topics/15-queue.md)**
+16. **[Deque (Double-Ended Queue)](./topics/16-deque.md)**
+17. **[Tree (Binary Tree, BST, DFS & BFS)](./topics/17-tree.md)**
+18. **[Heap (`PriorityQueue`)](./topics/18-heap.md)**
+19. **[Graph (Adjacency List, BFS/DFS, Topological Sort, Dijkstra)](./topics/19-graph.md)**
 
-How to Start Learning DSA?
-
-Pick a Programming Language: Choose one language — C++, C#,Java, Python, or JavaScript — and focus on mastering the basics.
-Understand Time and Space Complexity: Learn how to measure the efficiency of your solutions.
-Explore Core Topics: Study data structures like arrays and linked lists, and algorithms like sorting and searching.
-Practice Regularly: Use platforms like GfG Problem of the Day to build consistency.
-Follow a Roadmap: Stick to a structured learning path, solving problems and taking quizzes along the way.
-
-Step-by-Step DSA Learning Path:
-
-Here are the key topics you’ll need to learn in DSA, with a short explanation for each. 
-Don’t worry — you’ll get to learn them in detail step by step!
-
-1. Logic Building
-
-Start by strengthening your logical thinking and problem-solving fundamentals.
-
-2. Complexity Analysis
-
-Understand how to analyze and optimize your code’s performance.
-
-3. Arrays
-
-Learn how arrays store data contiguously and offer fast access.
-
-4. Searching Techniques
-
-Explore algorithms that help find elements in data efficiently.
-
-5. Sorting Methods
-
-Learn to organize data in a specific order, such as ascending or descending.
-
-6. Hashing
-
-Use hashing for quick insertions, lookups, and deletions using key-value mapping.
-
-7. Two Pointer Method
-
-Utilize two indices to solve problems efficiently in arrays.
-
-8. Sliding Window
-
-Improve performance by reusing data from previous computations in a moving window.
-
-9. Prefix Sum
-
-Use prefix sums to solve range query problems quickly.
-
-10. Strings
-
-Handle sequences of characters and learn string manipulation.
-
-11. Recursion
-
-Dive into functions that call themselves to break down problems.
-
-12. Matrix/Grid
-
-Work with 2D arrays to solve complex spatial problems.
-
-13. Linked List
-
-Understand this dynamic data structure and how it differs from arrays.
-
-14. Stack
-
-Explore this LIFO structure used in backtracking and parsing.
-
-15. Queue
-
-Learn the FIFO structure useful in scheduling and task management.
-
-16. Deque
-
-A versatile structure that allows operations on both ends.
-
-17. Tree
-
-Study hierarchical structures ideal for storing data with relationships.
-
-18. Heap
-
-Use this complete binary tree for priority-based problems.
-
-19. Graph
-
-Model relationships with vertices and edges — useful in social networks and maps.
-
-Algorithm Techniques
-
-20. Greedy Algorithms
-
-Make the most optimal choice at each step — works well when local choices lead to global solutions.
-
-21. Dynamic Programming
-
-Break complex problems into smaller overlapping subproblems and store their results to save time.
-
-22. Additional Algorithmic Approaches
-    
-Bit Manipulation: Optimize with binary operations.
-Backtracking: Explore all possibilities by reverting choices when needed.
-Divide and Conquer: Split problems into smaller chunks, solve, and combine.
-Branch and Bound: Ideal for optimization problems; prune suboptimal solutions early.
-Geometry Algorithms: Deal with points, lines, and polygons.
-Randomized Algorithms: Use probabilistic logic for simpler or faster solutions.
-
-23. Advanced Data Structures
-    
-Deepen your knowledge with structures used in complex and high-performance systems:
-Trie: Fast text or prefix searching
-Segment Tree: Handle range queries and updates efficiently
-Red-Black Tree: Self-balancing binary search tree
-Binary Indexed Tree (Fenwick Tree): Efficient prefix queries
+### Phase 3: Expert Algorithms & Advanced Structures
+20. **[Greedy Algorithms](./topics/20-greedy-algorithms.md)**
+21. **[Dynamic Programming (Memoization & Tabulation)](./topics/21-dynamic-programming.md)**
+22. **[Additional Algorithms (Bit Manipulation, Backtracking, Divide & Conquer)](./topics/22-additional-algorithms.md)**
+23. **[Advanced Data Structures (Trie, Segment Tree, Fenwick Tree, Red-Black Tree)](./topics/23-advanced-data-structures.md)**
