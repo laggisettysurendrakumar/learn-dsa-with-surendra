@@ -10,7 +10,7 @@
 
 ---
 
-## Step-by-Step DSA Learning Path (23 Topics · Beginner → Expert)
+## Step-by-Step DSA Learning Path (29 Topics · Beginner → Expert)
 
 Each topic includes **plain-English intuition**, **well-commented C# examples**, and **graded practice problems (Easy / Medium / Hard)**:
 
@@ -42,6 +42,12 @@ Each topic includes **plain-English intuition**, **well-commented C# examples**,
 21. **[Dynamic Programming (Memoization & Tabulation)](./topics/21-dynamic-programming.md)**
 22. **[Additional Algorithms (Bit Manipulation, Backtracking, Divide & Conquer)](./topics/22-additional-algorithms.md)**
 23. **[Advanced Data Structures (Trie, Segment Tree, Fenwick Tree, Red-Black Tree)](./topics/23-advanced-data-structures.md)**
+24. **[Disjoint Set Union (Union-Find)](./topics/24-disjoint-set-union-find.md)**
+25. **[Minimum Spanning Tree (Kruskal's & Prim's Algorithms)](./topics/25-minimum-spanning-tree.md)**
+26. **[Shortest Paths (Bellman-Ford & Floyd-Warshall)](./topics/26-bellman-ford-and-floyd-warshall.md)**
+27. **[String Matching (KMP & Rabin-Karp)](./topics/27-string-matching-kmp-rabin-karp.md)**
+28. **[Circular Queue & Monotonic Queue](./topics/28-circular-and-monotonic-queue.md)**
+29. **[Balanced Trees (AVL Tree & Red-Black Tree)](./topics/29-balanced-trees-avl-red-black.md)**
 
 ---
 
