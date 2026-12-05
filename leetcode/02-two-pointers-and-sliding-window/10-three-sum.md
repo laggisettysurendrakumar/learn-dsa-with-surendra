@@ -1,0 +1,34 @@
+# 10. 3Sum (Medium)
+
+## Problem Summary
+Find all **unique** triplets `[a, b, c]` in `nums` such that `a + b + c == 0`.
+
+## Intuition
+Sort `nums` (`O(n log n)`). Fix `nums[i]` (skipping duplicates `nums[i] == nums[i-1]`), then run **Two Pointers** (`l = i + 1`, `r = n - 1`) to find pairs summing to `-nums[i]`.
+
+## C# Solution
+```csharp
+public class Solution {
+    public IList<IList<int>> ThreeSum(int[] nums) {
+        Array.Sort(nums);
+        var res = new List<IList<int>>();
+        for (int i = 0; i < nums.Length - 2; i++) {
+            if (nums[i] > 0) break;
+            if (i > 0 && nums[i] == nums[i - 1]) continue;
+            int l = i + 1, r = nums.Length - 1;
+            while (l < r) {
+                int sum = nums[i] + nums[l] + nums[r];
+                if (sum == 0) {
+                    res.Add(new List<int> { nums[i], nums[l], nums[r] });
+                    while (l < r && nums[l] == nums[l + 1]) l++;
+                    while (l < r && nums[r] == nums[r - 1]) r--;
+                    l++; r--;
+                } else if (sum < 0) l++;
+                else r--;
+            }
+        }
+        return res;
+    }
+}
+```
+- **Time:** `O(n²)` · **Space:** `O(1)` (excluding output)

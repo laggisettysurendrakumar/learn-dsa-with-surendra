@@ -42,3 +42,11 @@ Each topic includes **plain-English intuition**, **well-commented C# examples**,
 21. **[Dynamic Programming (Memoization & Tabulation)](./topics/21-dynamic-programming.md)**
 22. **[Additional Algorithms (Bit Manipulation, Backtracking, Divide & Conquer)](./topics/22-additional-algorithms.md)**
 23. **[Advanced Data Structures (Trie, Segment Tree, Fenwick Tree, Red-Black Tree)](./topics/23-advanced-data-structures.md)**
+
+---
+
+## Interview Practice: Top 50 DSA Problems in C#
+
+Ready to apply these concepts to real coding interviews? Work through our curated, pattern-grouped problem set with beginner-to-optimal intuition, step-by-step dry runs, and clean C# solutions:
+
+- **[Top 50 DSA Interview Problems in C#](./leetcode/README.md)** — 50 essential problems across 8 core patterns (Arrays & Hashing, Two Pointers & Sliding Window, Stacks & Binary Search, Linked Lists, Trees & Tries, Heaps & Backtracking, Graphs, and Dynamic Programming & Greedy).
