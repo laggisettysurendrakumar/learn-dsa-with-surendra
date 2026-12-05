@@ -15,7 +15,7 @@
 Each topic includes **plain-English intuition**, **well-commented C# examples**, and **graded practice problems (Easy / Medium / Hard)**:
 
 ### Phase 1: Foundations & Core Arrays
-1. **[Logic Building](./1.%20Logic%20Building/1.%20Short%20info%20on%20Logic%20Building%20in%20Programming)** & **[Basic C# Problems](./1.%20Logic%20Building/2.%20basic%20problems)**
+1. **[Logic Building in C#](./topics/01-logic-building.md)** (plus [starter notes](./1.%20Logic%20Building/1.%20Short%20info%20on%20Logic%20Building%20in%20Programming) & [basic problems](./1.%20Logic%20Building/2.%20basic%20problems))
 2. **[Complexity Analysis (Big-O Time & Space)](./topics/02-complexity-analysis.md)**
 3. **[Arrays (Contiguous Memory & Kadane's Algorithm)](./topics/03-arrays.md)**
 4. **[Searching Techniques (Linear & Binary Search)](./topics/04-searching-techniques.md)**
@@ -50,3 +50,10 @@ Each topic includes **plain-English intuition**, **well-commented C# examples**,
 Ready to apply these concepts to real coding interviews? Work through our curated, pattern-grouped problem set with beginner-to-optimal intuition, step-by-step dry runs, and clean C# solutions:
 
 - **[Top 50 DSA Interview Problems in C#](./leetcode/README.md)** — 50 essential problems across 8 core patterns (Arrays & Hashing, Two Pointers & Sliding Window, Stacks & Binary Search, Linked Lists, Trees & Tries, Heaps & Backtracking, Graphs, and Dynamic Programming & Greedy).
+
+---
+
+## Quick Reference & Study Plans
+
+- **[C# DSA & Pattern Cheat Sheet](./cheatsheet.md)** — Big-O complexities of C# collections, "Which Pattern Should I Use?" decision table, constraint-to-complexity guide, and common C# interview gotchas.
+- **[Guided Study Plans](./study-plans.md)** — Choose between the **4-Week Beginner → Expert Plan** or the **7-Day Rapid Interview Revision Plan**.
