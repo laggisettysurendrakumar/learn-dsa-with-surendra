@@ -50,6 +50,7 @@ Each topic includes **plain-English intuition**, **well-commented C# examples**,
 Ready to apply these concepts to real coding interviews? Work through our curated, pattern-grouped problem set with beginner-to-optimal intuition, step-by-step dry runs, and clean C# solutions:
 
 - **[Top 50 DSA Interview Problems in C#](./leetcode/README.md)** — 50 essential problems across 8 core patterns (Arrays & Hashing, Two Pointers & Sliding Window, Stacks & Binary Search, Linked Lists, Trees & Tries, Heaps & Backtracking, Graphs, and Dynamic Programming & Greedy).
+- **[Top 50 MAANG (Microsoft, Google, Meta, Amazon, Apple) Interview Questions in C#](./maang-top-50/README.md)** — 50 company-focused DSA problems (10 per company) with step-by-step problem-solving explanations, dry runs, and interviewer follow-ups.
 
 ---
 
