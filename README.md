@@ -64,3 +64,4 @@ Ready to apply these concepts to real coding interviews? Work through our curate
 
 - **[C# DSA & Pattern Cheat Sheet](./cheatsheet.md)** — Big-O complexities of C# collections, "Which Pattern Should I Use?" decision table, constraint-to-complexity guide, and common C# interview gotchas.
 - **[Guided Study Plans](./study-plans.md)** — Choose between the **4-Week Beginner → Expert Plan** or the **7-Day Rapid Interview Revision Plan**.
+- **[Concept-Wise Preparation (8-Week C# Roadmap)](./concept-wise-preparation/README.md)** — Week-by-week concept guides with key concepts, detailed C# walkthroughs for every practice problem, and pattern-memory tips.
